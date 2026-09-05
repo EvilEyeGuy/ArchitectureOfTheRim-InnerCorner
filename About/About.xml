@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ModMetaData>
+	<name>Architecture of the Rim (incl. corners)</name>
+	<author>Evil Eye Guy</author>
+	<url></url>
+	<supportedVersions>
+		<li>1.5</li>
+		<li>1.6</li>
+	</supportedVersions>
+	
+	<packageId>EEG.Architecture</packageId>
+	<description>Original Author: AobaKuma</description>
+
+	<modIconPath IgnoreIfNoMatchingField="True">UI/eeg</modIconPath>
+	
+	<modDependencies>
+	</modDependencies>
+	
+	<loadAfter>
+		<li>OskarPotocki.VanillaFactionsExpanded.Core</li>
+		<li>brrainz.harmony</li>
+		<li>shork.torpedo.architecture</li>
+	</loadAfter>
+</ModMetaData>
