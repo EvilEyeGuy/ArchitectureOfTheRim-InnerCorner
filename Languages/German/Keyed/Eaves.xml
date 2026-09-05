@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <EEG_Eaves_RestoreOld>Alte Darstellung wiederherstellen</EEG_Eaves_RestoreOld>
+  <EEG_Eaves_RestoreOldTip>Traufen werden jetzt auf dem Mauerfeld gebaut und zeichnen ihr Dachband auf genau diesem Feld. In einer Kolonie, die nach der alten Bauweise entstanden ist, stehen die Traufen weiterhin vor der Mauer, ihr Dachband liegt dadurch um ein Feld daneben. Mit dieser Option werden sie wieder wie frueher gezeichnet, du kannst also weiterspielen ohne irgendetwas neu zu bauen.</EEG_Eaves_RestoreOldTip>
+
+  <EEG_Eaves_Note>Die Einstellung wirkt sofort, ohne Neustart. Es wird nichts verschoben und nichts neu gebaut, es aendert sich nur, wie die Traufen gezeichnet werden. Eckstuecke sind nicht betroffen, die sassen ohnehin schon auf dem Mauerfeld.</EEG_Eaves_Note>
+
+  <EEG_Eaves_ShowNoticeAgain>Einmaligen Hinweis erneut zeigen</EEG_Eaves_ShowNoticeAgain>
+
+  <EEG_Eaves_NoticeTitle>Architecture of the Rim</EEG_Eaves_NoticeTitle>
+  <EEG_Eaves_Notice>Traufen werden jetzt auf dem Mauerfeld selbst gebaut und zeichnen ihr Dachband auf diesem Feld. Sie verhalten sich damit wie ein normales Gebaeude auf einem Feld. Das Feld vor der Mauer bleibt frei fuer Blumen und Lagerplaetze.\n\nHast du eine Kolonie nach der alten Bauweise, stehen deren Traufen weiterhin vor der Mauer und sehen jetzt um ein Feld verschoben aus. Du kannst die alte Darstellung unter Optionen, Mod-Einstellungen, Architecture of the Rim zurueckholen und ohne Neubau weiterspielen.\n\nDu kannst das gleich hier mit dem Knopf unten tun. Es wirkt sofort, ohne Neustart.</EEG_Eaves_Notice>
+  <EEG_Eaves_NoticeKeep>Passt so</EEG_Eaves_NoticeKeep>
+  <EEG_Eaves_NoticeRestore>Alte Darstellung wiederherstellen</EEG_Eaves_NoticeRestore>
+  <EEG_Eaves_Restored>Die Traufen werden wieder wie frueher gezeichnet.</EEG_Eaves_Restored>
+
+</LanguageData>

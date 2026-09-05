@@ -109,6 +109,11 @@
 			<graphicClass>Graphic_Multi</graphicClass>
 			<texPath>Things/Building/Eave/Eave</texPath>
 			<drawSize>(3,3)</drawSize>
+			<!-- Sitzt auf dem Mauerfeld, die Grafik wird deshalb nicht mehr auf das Nachbarfeld gezeichnet. -->
+			<drawOffsetNorth>(0,0,-1)</drawOffsetNorth>
+			<drawOffsetSouth>(0,0,1)</drawOffsetSouth>
+			<drawOffsetEast>(-1,0,0)</drawOffsetEast>
+			<drawOffsetWest>(1,0,0)</drawOffsetWest>
 		</graphicData>
 		<uiIconPath>Things/Building/Eave_Icon</uiIconPath>
 		<statBases>
@@ -145,6 +150,11 @@
 			<graphicClass>Graphic_Multi</graphicClass>
 			<texPath>Things/Building/Eave/Eave</texPath>
 			<drawSize>(3,1.5)</drawSize>
+			<!-- Sitzt auf dem Mauerfeld, die Grafik wird deshalb nicht mehr auf das Nachbarfeld gezeichnet. -->
+			<drawOffsetNorth>(0,0,-1)</drawOffsetNorth>
+			<drawOffsetSouth>(0,0,1)</drawOffsetSouth>
+			<drawOffsetEast>(-1,0,0)</drawOffsetEast>
+			<drawOffsetWest>(1,0,0)</drawOffsetWest>
 		</graphicData>
 		<uiIconPath>Things/Building/Eave_Icon</uiIconPath>
 		<statBases>
@@ -281,6 +291,11 @@
 			<graphicClass>Graphic_Multi</graphicClass>
 			<texPath>Things/Building/stonyEave/stonyEave</texPath>
 			<drawSize>(3,3)</drawSize>
+			<!-- Sitzt auf dem Mauerfeld, die Grafik wird deshalb nicht mehr auf das Nachbarfeld gezeichnet. -->
+			<drawOffsetNorth>(0,0,-1)</drawOffsetNorth>
+			<drawOffsetSouth>(0,0,1)</drawOffsetSouth>
+			<drawOffsetEast>(-1,0,0)</drawOffsetEast>
+			<drawOffsetWest>(1,0,0)</drawOffsetWest>
 		</graphicData>
 		<uiIconPath>Things/Building/stonyEave_Icon</uiIconPath>
 		<statBases>
@@ -317,6 +332,11 @@
 			<graphicClass>Graphic_Multi</graphicClass>
 			<texPath>Things/Building/stonyEave/stonyEave</texPath>
 			<drawSize>(3,1.5)</drawSize>
+			<!-- Sitzt auf dem Mauerfeld, die Grafik wird deshalb nicht mehr auf das Nachbarfeld gezeichnet. -->
+			<drawOffsetNorth>(0,0,-1)</drawOffsetNorth>
+			<drawOffsetSouth>(0,0,1)</drawOffsetSouth>
+			<drawOffsetEast>(-1,0,0)</drawOffsetEast>
+			<drawOffsetWest>(1,0,0)</drawOffsetWest>
 		</graphicData>
 		<uiIconPath>Things/Building/stonyEave_Icon</uiIconPath>
 		<statBases>
@@ -354,6 +374,11 @@
 			<graphicClass>Graphic_Multi</graphicClass>
 			<texPath>Things/Building/stonyEave/stonyEave-innercornersmall</texPath>
 			<drawSize>(3,3)</drawSize>
+			<!-- Sitzt auf dem Mauerfeld, die Grafik wird deshalb nicht mehr auf das Nachbarfeld gezeichnet. -->
+			<drawOffsetNorth>(0,0,1)</drawOffsetNorth>
+			<drawOffsetSouth>(0,0,-1)</drawOffsetSouth>
+			<drawOffsetEast>(1,0,0)</drawOffsetEast>
+			<drawOffsetWest>(-1,0,0)</drawOffsetWest>
 		</graphicData>
 		<uiIconPath>Things/Building/stonyEave/stonyEave-innercornersmall_south</uiIconPath>
 		<statBases>
@@ -500,6 +525,11 @@
 			<graphicClass>Graphic_Multi</graphicClass>
 			<texPath>Things/Building/woodyEave/woodyEave</texPath>
 			<drawSize>(3,3)</drawSize>
+			<!-- Sitzt auf dem Mauerfeld, die Grafik wird deshalb nicht mehr auf das Nachbarfeld gezeichnet. -->
+			<drawOffsetNorth>(0,0,-1)</drawOffsetNorth>
+			<drawOffsetSouth>(0,0,1)</drawOffsetSouth>
+			<drawOffsetEast>(-1,0,0)</drawOffsetEast>
+			<drawOffsetWest>(1,0,0)</drawOffsetWest>
 		</graphicData>
 		<uiIconPath>Things/Building/woodyEave_Icon</uiIconPath>
 		<statBases>
@@ -536,6 +566,11 @@
 			<graphicClass>Graphic_Multi</graphicClass>
 			<texPath>Things/Building/woodyEave/woodyEave</texPath>
 			<drawSize>(3,1.5)</drawSize>
+			<!-- Sitzt auf dem Mauerfeld, die Grafik wird deshalb nicht mehr auf das Nachbarfeld gezeichnet. -->
+			<drawOffsetNorth>(0,0,-1)</drawOffsetNorth>
+			<drawOffsetSouth>(0,0,1)</drawOffsetSouth>
+			<drawOffsetEast>(-1,0,0)</drawOffsetEast>
+			<drawOffsetWest>(1,0,0)</drawOffsetWest>
 		</graphicData>
 		<uiIconPath>Things/Building/woodyEave_Icon</uiIconPath>
 		<statBases>
@@ -573,6 +608,11 @@
 			<graphicClass>Graphic_Multi</graphicClass>
 			<texPath>Things/Building/woodyEave/woodyEave-innercornersmall</texPath>
 			<drawSize>(3,3)</drawSize>
+			<!-- Sitzt auf dem Mauerfeld, die Grafik wird deshalb nicht mehr auf das Nachbarfeld gezeichnet. -->
+			<drawOffsetNorth>(0,0,1)</drawOffsetNorth>
+			<drawOffsetSouth>(0,0,-1)</drawOffsetSouth>
+			<drawOffsetEast>(1,0,0)</drawOffsetEast>
+			<drawOffsetWest>(-1,0,0)</drawOffsetWest>
 		</graphicData>
 		<uiIconPath>Things/Building/woodyEave/woodyEave-innercornersmall_south</uiIconPath>
 		<statBases>
