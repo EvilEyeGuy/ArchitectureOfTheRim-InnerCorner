@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <EEG_Eaves_RestoreOld>Restore the old drawing</EEG_Eaves_RestoreOld>
-  <EEG_Eaves_RestoreOldTip>Eaves are now built on the wall tile and their roof band is drawn on that same tile. In a colony built the old way the eaves still stand in front of the wall, so their roof band ends up one tile off. Turn this on and they are drawn the old way again, so you can keep playing without rebuilding anything.</EEG_Eaves_RestoreOldTip>
+  <EEG_Eaves_RestoreOld>Restore the old eave position</EEG_Eaves_RestoreOld>
+  <EEG_Eaves_RestoreOldTip>Eaves are now placed on the wall tile itself. In a colony built before this update the eaves still stand in front of the wall, so they will look shifted by one tile. Turn this on to draw them the old way again and keep playing without rebuilding anything.</EEG_Eaves_RestoreOldTip>
 
   <EEG_Eaves_Note>The setting takes effect immediately, no restart needed. Nothing is moved or rebuilt, only the way the eaves are drawn changes. Corner pieces are unaffected, they already sat on the wall tile.</EEG_Eaves_Note>
 
-  <EEG_Eaves_ShowNoticeAgain>Show the one-time notice again</EEG_Eaves_ShowNoticeAgain>
+  <EEG_Eaves_ShowNoticeAgain>Show this notice again</EEG_Eaves_ShowNoticeAgain>
 
   <EEG_Eaves_NoticeTitle>Architecture of the Rim</EEG_Eaves_NoticeTitle>
-  <EEG_Eaves_Notice>Eaves are now built on the wall tile itself and their roof band is drawn on that tile, so they behave like an ordinary one tile building. The tile in front of the wall stays free for flowers and stockpiles.\n\nIf you have a colony built the old way, its eaves still stand in front of the wall and will now look shifted by one tile. You can restore the old drawing under Options, Mod settings, Architecture of the Rim, and keep playing without rebuilding anything.\n\nYou can do that right now with the button below. It takes effect immediately, no restart needed.</EEG_Eaves_Notice>
+  <EEG_Eaves_Notice>Architecture of the Rim has been updated and the position of the eaves has changed. They can now be placed directly on top of a wall, so you can build fields, structures and stockpiles "underneath" them.\n\nIf you do not want to rebuild everything, you can undo this change in the mod settings: Options &gt; Mod options &gt; Architecture of the Rim.</EEG_Eaves_Notice>
   <EEG_Eaves_NoticeKeep>Sounds good</EEG_Eaves_NoticeKeep>
-  <EEG_Eaves_NoticeRestore>Restore the old drawing</EEG_Eaves_NoticeRestore>
+  <EEG_Eaves_NoticeRestore>Undo it now</EEG_Eaves_NoticeRestore>
   <EEG_Eaves_Restored>Eaves are drawn the old way again.</EEG_Eaves_Restored>
 
 </LanguageData>
