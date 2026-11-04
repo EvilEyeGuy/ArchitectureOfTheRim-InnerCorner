@@ -56,6 +56,7 @@
 					<li>(0.5, 0, 0.5)</li>
 				</offsets>
 			</li>
+			<li MayRequire="EvilEyeGuy.WeatherReimagined" Class="WeatherReimagined.EaveExtension" />
 		</modExtensions>
 	</ThingDef>
 	
