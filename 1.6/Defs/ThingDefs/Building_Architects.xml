@@ -61,6 +61,7 @@
 	</ThingDef>
 	
 	<ThingDef ParentName="BaseRafterBuilding" Name="BaseRoofBuilding" Abstract="True">
+		<canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
 		<holdsRoof>false</holdsRoof>    
 		<building>
 			<isEdifice>false</isEdifice>

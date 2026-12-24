@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AR_EaveLine_Simple.label>Traufe (einfach)</AR_EaveLine_Simple.label>
+  <AR_EaveLine_Simple.description>Schlichte Bretter am Dachrand. Aus Holz, Metall oder Stein. Einfach über eine Mauer ziehen: Geraden, Ecken und Schrägen ergeben sich von selbst. Braucht eine Mauer mit Außenseite.</AR_EaveLine_Simple.description>
+  <AR_EaveLine_Stony.label>Traufe (Ziegel)</AR_EaveLine_Stony.label>
+  <AR_EaveLine_Stony.description>Reihen von Dachziegeln am Dachrand. Einfach über eine Mauer ziehen: Geraden, Ecken und Schrägen ergeben sich von selbst. Braucht eine Mauer mit Außenseite.</AR_EaveLine_Stony.description>
+  <AR_EaveLine_Woody.label>Traufe (Holz)</AR_EaveLine_Woody.label>
+  <AR_EaveLine_Woody.description>Holzbretter am Dachrand. Einfach über eine Mauer ziehen: Geraden, Ecken und Schrägen ergeben sich von selbst. Braucht eine Mauer mit Außenseite.</AR_EaveLine_Woody.description>
+  <AR_EaveLine_Thatch.label>Traufe (Stroh)</AR_EaveLine_Thatch.label>
+  <AR_EaveLine_Thatch.description>Strohlagen am Dachrand. Billig, brennt aber leicht. Einfach über eine Mauer ziehen: Geraden, Ecken und Schrägen ergeben sich von selbst. Braucht eine Mauer mit Außenseite.</AR_EaveLine_Thatch.description>
+  <AR_EaveLine_Shingle.label>Traufe (Schindeln)</AR_EaveLine_Shingle.label>
+  <AR_EaveLine_Shingle.description>Reihen von gespaltenen Holzschindeln am Dachrand. Einfach über eine Mauer ziehen: Geraden, Ecken und Schrägen ergeben sich von selbst. Braucht eine Mauer mit Außenseite.</AR_EaveLine_Shingle.description>
+  <AR_EaveLine_Slate.label>Traufe (Schiefer)</AR_EaveLine_Slate.label>
+  <AR_EaveLine_Slate.description>Reihen von dünnen Schieferplatten am Dachrand. Einfach über eine Mauer ziehen: Geraden, Ecken und Schrägen ergeben sich von selbst. Braucht eine Mauer mit Außenseite.</AR_EaveLine_Slate.description>
+</LanguageData>

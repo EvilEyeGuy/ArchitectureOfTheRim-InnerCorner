@@ -14,4 +14,28 @@
   <EEG_Eaves_NoticeRestore>Undo it now</EEG_Eaves_NoticeRestore>
   <EEG_Eaves_Restored>Eaves are drawn the old way again.</EEG_Eaves_Restored>
 
+  <EEG_AutoEaves_Label>Auto eaves</EEG_AutoEaves_Label>
+  <EEG_AutoEaves_Desc>Choose eave style and material, then click a wall. Eave blueprints are placed around the whole building. Corners and diagonals are chosen automatically. Inner walls get none.</EEG_AutoEaves_Desc>
+  <EEG_AutoEaves_Simple>Simple</EEG_AutoEaves_Simple>
+  <EEG_AutoEaves_Stony>Stony</EEG_AutoEaves_Stony>
+  <EEG_AutoEaves_Woody>Woody</EEG_AutoEaves_Woody>
+  <EEG_AutoEaves_ChooseFirst>Choose eave style and material first.</EEG_AutoEaves_ChooseFirst>
+  <EEG_AutoEaves_ClickWall>Click a wall.</EEG_AutoEaves_ClickWall>
+  <EEG_AutoEaves_Done>{0} eaves planned, {1} spots occupied.</EEG_AutoEaves_Done>
+  <EEG_AutoEaves_Thatch>Thatched</EEG_AutoEaves_Thatch>
+  <EEG_AutoEaves_Shingle>Shingles</EEG_AutoEaves_Shingle>
+  <EEG_AutoEaves_Slate>Slate</EEG_AutoEaves_Slate>
+  <EEG_Eave_Square>Square corners</EEG_Eave_Square>
+  <EEG_Eave_SquareDesc>Off: stepped walls get diagonal eaves. On: the eaves follow every step of the wall. Applies to all connected eaves.</EEG_Eave_SquareDesc>
+  <EEG_Eave_AutoDiagonals>Automatic diagonals</EEG_Eave_AutoDiagonals>
+  <EEG_Eave_AutoDiagonalsTip>On: eaves turn diagonal where the wall has a step. Off: diagonal eaves are only used over diagonal walls. Takes effect immediately, also on eaves that are already built.</EEG_Eave_AutoDiagonalsTip>
+  <EEG_Eave_DiagonalNoticeTitle>Diagonal eaves</EEG_Eave_DiagonalNoticeTitle>
+  <EEG_Eave_DiagonalNotice>Eaves turn diagonal automatically where the wall has a step.\n\nIf you do not like this, you can turn it off in the settings: Options &gt; Mod options &gt; Architecture of the Rim &gt; Automatic diagonals. Diagonal eaves are then only used over diagonal walls.</EEG_Eave_DiagonalNotice>
+  <EEG_Eave_OpenSettings>Open settings</EEG_Eave_OpenSettings>
+  <EEG_Eave_NeedsWall>Must be placed on a wall.</EEG_Eave_NeedsWall>
+  <EEG_Eave_NeedsOutside>This wall has no outer side here.</EEG_Eave_NeedsOutside>
+  <EEG_Roofs_Experimental>Roof view (experimental)</EEG_Roofs_Experimental>
+  <EEG_Roofs_ExperimentalTip>Draws roofs over houses with eaves on all sides. A button at the bottom right shows and hides the roofs. Not finished yet: lamps do not light the roofs, and some labels are visible through them.</EEG_Roofs_ExperimentalTip>
+  <EEG_Roofs_Toggle>Show roofs over houses with eaves.</EEG_Roofs_Toggle>
+
 </LanguageData>

@@ -7,6 +7,7 @@
     <specialDesignatorClasses>
       <li>Designator_Cancel</li>
       <li>Designator_Deconstruct</li>
+      <li>EEG.Architecture.Designator_AutoEaves</li>
     </specialDesignatorClasses>
   </DesignationCategoryDef>  
 </Defs>

@@ -14,4 +14,28 @@
   <EEG_Eaves_NoticeRestore>Jetzt rueckgaengig machen</EEG_Eaves_NoticeRestore>
   <EEG_Eaves_Restored>Die Traufen werden wieder wie frueher gezeichnet.</EEG_Eaves_Restored>
 
+  <EEG_AutoEaves_Label>Traufen automatisch</EEG_AutoEaves_Label>
+  <EEG_AutoEaves_Desc>Traufenart und Material wählen, dann auf eine Mauer klicken. Rund um das ganze Gebäude werden Traufen als Bauplan gesetzt. Ecken und Schrägen ergeben sich von selbst. Innenwände bekommen keine.</EEG_AutoEaves_Desc>
+  <EEG_AutoEaves_Simple>Einfach</EEG_AutoEaves_Simple>
+  <EEG_AutoEaves_Stony>Stein</EEG_AutoEaves_Stony>
+  <EEG_AutoEaves_Woody>Holz</EEG_AutoEaves_Woody>
+  <EEG_AutoEaves_ChooseFirst>Erst Traufenart und Material wählen.</EEG_AutoEaves_ChooseFirst>
+  <EEG_AutoEaves_ClickWall>Auf eine Mauer klicken.</EEG_AutoEaves_ClickWall>
+  <EEG_AutoEaves_Done>{0} Traufen geplant, {1} Plätze belegt.</EEG_AutoEaves_Done>
+  <EEG_AutoEaves_Thatch>Stroh</EEG_AutoEaves_Thatch>
+  <EEG_AutoEaves_Shingle>Schindeln</EEG_AutoEaves_Shingle>
+  <EEG_AutoEaves_Slate>Schiefer</EEG_AutoEaves_Slate>
+  <EEG_Eave_Square>Eckige Ecken</EEG_Eave_Square>
+  <EEG_Eave_SquareDesc>Aus: Mauern mit Stufen bekommen schräge Traufen. An: Die Traufen folgen jeder Stufe der Mauer. Gilt für alle verbundenen Traufen.</EEG_Eave_SquareDesc>
+  <EEG_Eave_AutoDiagonals>Automatische Schrägen</EEG_Eave_AutoDiagonals>
+  <EEG_Eave_AutoDiagonalsTip>An: Wo die Mauer eine Stufe macht, werden die Traufen schräg. Aus: Schräge Traufen gibt es nur noch über diagonalen Mauern. Wirkt sofort, auch auf schon gebaute Traufen.</EEG_Eave_AutoDiagonalsTip>
+  <EEG_Eave_DiagonalNoticeTitle>Schräge Traufen</EEG_Eave_DiagonalNoticeTitle>
+  <EEG_Eave_DiagonalNotice>Wo die Mauer eine Stufe macht, werden die Traufen automatisch schräg.\n\nWenn dir das nicht gefällt, kannst du es in den Einstellungen ausschalten: Optionen &gt; Mod-Einstellungen &gt; Architecture of the Rim &gt; Automatische Schrägen. Schräge Traufen gibt es dann nur noch über diagonalen Mauern.</EEG_Eave_DiagonalNotice>
+  <EEG_Eave_OpenSettings>Einstellungen öffnen</EEG_Eave_OpenSettings>
+  <EEG_Eave_NeedsWall>Muss auf einer Mauer stehen.</EEG_Eave_NeedsWall>
+  <EEG_Eave_NeedsOutside>Diese Mauer hat hier keine Außenseite.</EEG_Eave_NeedsOutside>
+  <EEG_Roofs_Experimental>Dachansicht (experimentell)</EEG_Roofs_Experimental>
+  <EEG_Roofs_ExperimentalTip>Zeichnet Dächer über Häuser, die rundherum Traufen haben. Unten rechts erscheint ein Knopf, mit dem du die Dächer ein- und ausblendest. Noch nicht fertig: Lampen hellen die Dächer nicht auf, und manche Beschriftungen scheinen durch.</EEG_Roofs_ExperimentalTip>
+  <EEG_Roofs_Toggle>Dächer über Häusern mit Traufen zeigen.</EEG_Roofs_Toggle>
+
 </LanguageData>
