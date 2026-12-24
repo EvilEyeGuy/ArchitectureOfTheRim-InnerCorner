@@ -4,6 +4,9 @@
     <thingClass>EEG.Architecture.Building_Eave</thingClass>
     <holdsRoof>false</holdsRoof>
     <rotatable>false</rotatable>
+    <canOverlapZones>true</canOverlapZones>
+    <blockWind>false</blockWind>
+    <fillPercent>0</fillPercent>
     <graphicData Inherit="False">
       <graphicClass>EEG.Architecture.Graphic_Eave</graphicClass>
       <shaderType>Cutout</shaderType>
@@ -23,7 +26,7 @@
   <ThingDef ParentName="BaseEaveLine">
     <defName>AR_EaveLine_Simple</defName>
     <label>Simple Eaves</label>
-    <description>Plain boards along the edge of the roof. Can be made from wood, metal or stone. Drag it along a wall: straight pieces, corners and diagonals are chosen automatically. Needs a wall with an outer side.</description>
+    <description>Plain boards along the edge of the roof. Can be made from wood, metal or stone. Drag it along a wall: straight pieces, corners and diagonals are chosen automatically. Can also be placed on free ground outside, for example for a porch.</description>
     <graphicData>
       <texPath>Things/Building/EaveLine/Simple</texPath>
     </graphicData>
@@ -46,7 +49,7 @@
   <ThingDef ParentName="BaseEaveLine">
     <defName>AR_EaveLine_Stony</defName>
     <label>Stony Eaves</label>
-    <description>Rows of roof tiles along the edge of the roof. Drag it along a wall: straight pieces, corners and diagonals are chosen automatically. Needs a wall with an outer side.</description>
+    <description>Rows of roof tiles along the edge of the roof. Drag it along a wall: straight pieces, corners and diagonals are chosen automatically. Can also be placed on free ground outside, for example for a porch.</description>
     <graphicData>
       <texPath>Things/Building/EaveLine/Stony</texPath>
     </graphicData>
@@ -67,7 +70,7 @@
   <ThingDef ParentName="BaseEaveLine">
     <defName>AR_EaveLine_Woody</defName>
     <label>Woody Eaves</label>
-    <description>Wooden planks along the edge of the roof. Drag it along a wall: straight pieces, corners and diagonals are chosen automatically. Needs a wall with an outer side.</description>
+    <description>Wooden planks along the edge of the roof. Drag it along a wall: straight pieces, corners and diagonals are chosen automatically. Can also be placed on free ground outside, for example for a porch.</description>
     <graphicData>
       <texPath>Things/Building/EaveLine/Woody</texPath>
     </graphicData>
@@ -88,7 +91,7 @@
   <ThingDef ParentName="BaseEaveLine">
     <defName>AR_EaveLine_Thatch</defName>
     <label>Thatched Eaves</label>
-    <description>Layers of straw along the edge of the roof. Cheap, but burns easily. Drag it along a wall: straight pieces, corners and diagonals are chosen automatically. Needs a wall with an outer side.</description>
+    <description>Layers of straw along the edge of the roof. Cheap, but burns easily. Drag it along a wall: straight pieces, corners and diagonals are chosen automatically. Can also be placed on free ground outside, for example for a porch.</description>
     <graphicData>
       <texPath>Things/Building/EaveLine/Thatch</texPath>
       <color>(222, 186, 112)</color>
@@ -110,7 +113,7 @@
   <ThingDef ParentName="BaseEaveLine">
     <defName>AR_EaveLine_Shingle</defName>
     <label>Shingled Eaves</label>
-    <description>Rows of split wooden shingles along the edge of the roof. Drag it along a wall: straight pieces, corners and diagonals are chosen automatically. Needs a wall with an outer side.</description>
+    <description>Rows of split wooden shingles along the edge of the roof. Drag it along a wall: straight pieces, corners and diagonals are chosen automatically. Can also be placed on free ground outside, for example for a porch.</description>
     <graphicData>
       <texPath>Things/Building/EaveLine/Shingle</texPath>
     </graphicData>
@@ -131,7 +134,7 @@
   <ThingDef ParentName="BaseEaveLine">
     <defName>AR_EaveLine_Slate</defName>
     <label>Slate Eaves</label>
-    <description>Rows of thin slates along the edge of the roof. Drag it along a wall: straight pieces, corners and diagonals are chosen automatically. Needs a wall with an outer side.</description>
+    <description>Rows of thin slates along the edge of the roof. Drag it along a wall: straight pieces, corners and diagonals are chosen automatically. Can also be placed on free ground outside, for example for a porch.</description>
     <graphicData>
       <texPath>Things/Building/EaveLine/Slate</texPath>
     </graphicData>

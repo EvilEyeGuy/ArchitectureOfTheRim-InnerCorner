@@ -32,7 +32,7 @@
   <EEG_Eave_DiagonalNoticeTitle>Diagonal eaves</EEG_Eave_DiagonalNoticeTitle>
   <EEG_Eave_DiagonalNotice>Eaves turn diagonal automatically where the wall has a step.\n\nIf you do not like this, you can turn it off in the settings: Options &gt; Mod options &gt; Architecture of the Rim &gt; Automatic diagonals. Diagonal eaves are then only used over diagonal walls.</EEG_Eave_DiagonalNotice>
   <EEG_Eave_OpenSettings>Open settings</EEG_Eave_OpenSettings>
-  <EEG_Eave_NeedsWall>Must be placed on a wall.</EEG_Eave_NeedsWall>
+  <EEG_Eave_NeedsWall>Must be placed on a wall or on free ground outside.</EEG_Eave_NeedsWall>
   <EEG_Eave_NeedsOutside>This wall has no outer side here.</EEG_Eave_NeedsOutside>
   <EEG_Roofs_Experimental>Roof view (experimental)</EEG_Roofs_Experimental>
   <EEG_Roofs_ExperimentalTip>Draws roofs over houses with eaves on all sides. A button at the bottom right shows and hides the roofs. Not finished yet: lamps do not light the roofs, and some labels are visible through them.</EEG_Roofs_ExperimentalTip>
