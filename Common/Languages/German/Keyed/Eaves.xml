@@ -2,23 +2,30 @@
 <LanguageData>
 
   <EEG_Eaves_UseOldPieces>Alte Traufenteile verwenden</EEG_Eaves_UseOldPieces>
-  <EEG_Eaves_UseOldPiecesTip>An: Im Baumenü stehen wieder die alten Einzelteile, die du von Hand setzt und drehst. Die neuen Traufen und „Traufen automatisch“ sind ausgeblendet. Aus: Die neuen Traufen sind wieder da. Schon gebaute Traufen bleiben, wie sie sind. Wirkt sofort.</EEG_Eaves_UseOldPiecesTip>
+  <EEG_Eaves_UseOldPiecesTip>An: Im Baumenü stehen wieder die alten Einzelteile, die du von Hand setzt und drehst. Auch „Traufen automatisch“ setzt dann die alten Teile. Die neuen Traufen sind ausgeblendet. Aus: Die neuen Traufen sind wieder da. Schon gebaute Traufen bleiben, wie sie sind. Wirkt sofort.</EEG_Eaves_UseOldPiecesTip>
 
   <EEG_Eaves_RestoreOld>Alte Position der Traufen wiederherstellen</EEG_Eaves_RestoreOld>
   <EEG_Eaves_RestoreOldTip>Traufen werden jetzt auf dem Mauerfeld selbst platziert. In einer Kolonie, die vor diesem Update gebaut wurde, stehen sie weiterhin vor der Mauer und sehen dadurch um ein Feld verschoben aus. Mit dieser Option werden sie wieder wie frueher gezeichnet und du kannst weiterspielen, ohne etwas neu zu bauen.</EEG_Eaves_RestoreOldTip>
 
   <EEG_Eaves_Note>Die Einstellung wirkt sofort, ohne Neustart. Es wird nichts verschoben und nichts neu gebaut, es aendert sich nur, wie die Traufen gezeichnet werden. Eckstuecke sind nicht betroffen, die sassen ohnehin schon auf dem Mauerfeld.</EEG_Eaves_Note>
 
-  <EEG_Eaves_ShowNoticeAgain>Diesen Hinweis erneut zeigen</EEG_Eaves_ShowNoticeAgain>
-
-  <EEG_Eaves_NoticeTitle>Architecture of the Rim</EEG_Eaves_NoticeTitle>
-  <EEG_Eaves_Notice>Architecture of the Rim wurde aktualisiert und die Position der Traufen hat sich veraendert. Dadurch koennen sie direkt ueber der Mauer positioniert werden und du kannst "darunter" Felder, Strukturen und Lagerflaechen bauen.\n\nWenn du nicht alles neu bauen willst, kannst du diese Aenderung in den Mod-Einstellungen rueckgaengig machen: Optionen &gt; Mod-Einstellungen &gt; Architecture of the Rim.</EEG_Eaves_Notice>
-  <EEG_Eaves_NoticeKeep>Passt so</EEG_Eaves_NoticeKeep>
-  <EEG_Eaves_NoticeRestore>Jetzt rueckgaengig machen</EEG_Eaves_NoticeRestore>
-  <EEG_Eaves_Restored>Die Traufen werden wieder wie frueher gezeichnet.</EEG_Eaves_Restored>
+  <EEG_Eaves_ShowNews>Neuigkeiten anzeigen</EEG_Eaves_ShowNews>
+  <EEG_News_Title>Architecture of the Rim: Neue Traufen</EEG_News_Title>
+  <EEG_News_Eaves_Title>Neue Traufen</EEG_News_Eaves_Title>
+  <EEG_News_Eaves>Traufen ziehst du jetzt einfach über eine Mauer. Gerade Stücke, Ecken und Schrägen ergeben sich von selbst. Es gibt 6 Arten: einfach, Ziegel, Holz, Stroh, Schindeln und Schiefer.\n\n„Traufen automatisch“ setzt sie um ein ganzes Gebäude: Art und Material wählen, dann auf eine Mauer klicken.</EEG_News_Eaves>
+  <EEG_News_Diagonals_Title>Schräge Traufen</EEG_News_Diagonals_Title>
+  <EEG_News_Diagonals>Wo die Mauer eine Stufe macht, werden die Traufen schräg. Das kannst du in den Einstellungen ausschalten, oder für ein einzelnes Gebäude mit dem Knopf „Eckige Ecken“.</EEG_News_Diagonals>
+  <EEG_News_Porches_Title>Vordächer</EEG_News_Porches_Title>
+  <EEG_News_Porches>Draußen kannst du Traufen auch über freie Felder ziehen, zum Beispiel für Vordächer, Veranden und Pavillons.</EEG_News_Porches>
+  <EEG_News_Roofs_Title>Dachansicht (experimentell)</EEG_News_Roofs_Title>
+  <EEG_News_Roofs>Zeichnet Dächer über Häuser, die rundherum Traufen haben. Ab Werk aus, einschalten kannst du sie in den Einstellungen.</EEG_News_Roofs>
+  <EEG_News_Old_Title>Alte Traufenteile</EEG_News_Old_Title>
+  <EEG_News_Old>Schon gebaute Traufen bleiben, wie sie sind. Wenn dir die alten Einzelteile lieber sind, schalte in den Einstellungen „Alte Traufenteile verwenden“ ein. Dann stehen sie wieder im Baumenü, und auch „Traufen automatisch“ setzt sie.</EEG_News_Old>
+  <EEG_News_Close>Schließen</EEG_News_Close>
 
   <EEG_AutoEaves_Label>Traufen automatisch</EEG_AutoEaves_Label>
   <EEG_AutoEaves_Desc>Traufenart und Material wählen, dann auf eine Mauer klicken. Rund um das ganze Gebäude werden Traufen als Bauplan gesetzt. Ecken und Schrägen ergeben sich von selbst. Innenwände bekommen keine.</EEG_AutoEaves_Desc>
+  <EEG_AutoEaves_DescOld>Traufenart und Material wählen, dann auf eine Mauer klicken. Rund um das ganze Gebäude werden die alten Traufenteile als Bauplan gesetzt, mit passenden Ecken. Innenwände bekommen keine.</EEG_AutoEaves_DescOld>
   <EEG_AutoEaves_Simple>Einfach</EEG_AutoEaves_Simple>
   <EEG_AutoEaves_Stony>Stein</EEG_AutoEaves_Stony>
   <EEG_AutoEaves_Woody>Holz</EEG_AutoEaves_Woody>

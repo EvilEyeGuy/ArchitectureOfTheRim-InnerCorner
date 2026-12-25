@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BaseRafterBuilding" Name="BaseEaveLine" Abstract="True">
+    <thingClass>EEG.Architecture.Building_Eave</thingClass>
+    <holdsRoof>false</holdsRoof>
+    <rotatable>false</rotatable>
+    <canOverlapZones>true</canOverlapZones>
+    <blockWind>false</blockWind>
+    <fillPercent>0</fillPercent>
+    <graphicData Inherit="False">
+      <graphicClass>EEG.Architecture.Graphic_Eave</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>(3,3)</drawSize>
+      <damageData>
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <building>
+      <isEdifice>false</isEdifice>
+    </building>
+    <placeWorkers>
+      <li>EEG.Architecture.PlaceWorker_Eave</li>
+    </placeWorkers>
+    <modExtensions Inherit="False" />
+  </ThingDef>
+  <ThingDef ParentName="BaseEaveLine">
+    <defName>AR_EaveLine_Simple</defName>
+    <label>Simple Eaves</label>
+    <description>Plain boards along the edge of the roof. Can be made from wood, metal or stone. Drag it along a wall: straight pieces, corners and diagonals are chosen automatically. Can also be placed on free ground outside, for example for a porch.</description>
+    <graphicData>
+      <texPath>Things/Building/EaveLine/Simple</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/EaveLine/Simple_Icon</uiIconPath>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>135</WorkToBuild>
+      <Flammability>1.0</Flammability>
+      <Beauty>1</Beauty>
+      <MeditationFocusStrength>0.22</MeditationFocusStrength>
+      <Mass>1.5</Mass>
+    </statBases>
+    <costStuffCount>5</costStuffCount>
+    <stuffCategories>
+      <li>Metallic</li>
+      <li>Woody</li>
+      <li>Stony</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="BaseEaveLine">
+    <defName>AR_EaveLine_Stony</defName>
+    <label>Stony Eaves</label>
+    <description>Rows of roof tiles along the edge of the roof. Drag it along a wall: straight pieces, corners and diagonals are chosen automatically. Can also be placed on free ground outside, for example for a porch.</description>
+    <graphicData>
+      <texPath>Things/Building/EaveLine/Stony</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/EaveLine/Stony_Icon</uiIconPath>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>135</WorkToBuild>
+      <Flammability>1.0</Flammability>
+      <Beauty>3</Beauty>
+      <MeditationFocusStrength>0.22</MeditationFocusStrength>
+      <Mass>1.5</Mass>
+    </statBases>
+    <costStuffCount>5</costStuffCount>
+    <stuffCategories>
+      <li>Stony</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="BaseEaveLine">
+    <defName>AR_EaveLine_Woody</defName>
+    <label>Woody Eaves</label>
+    <description>Wooden planks along the edge of the roof. Drag it along a wall: straight pieces, corners and diagonals are chosen automatically. Can also be placed on free ground outside, for example for a porch.</description>
+    <graphicData>
+      <texPath>Things/Building/EaveLine/Woody</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/EaveLine/Woody_Icon</uiIconPath>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>135</WorkToBuild>
+      <Flammability>1.0</Flammability>
+      <Beauty>2</Beauty>
+      <MeditationFocusStrength>0.22</MeditationFocusStrength>
+      <Mass>1.5</Mass>
+    </statBases>
+    <costStuffCount>5</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="BaseEaveLine">
+    <defName>AR_EaveLine_Thatch</defName>
+    <label>Thatched Eaves</label>
+    <description>Layers of straw along the edge of the roof. Cheap, but burns easily. Drag it along a wall: straight pieces, corners and diagonals are chosen automatically. Can also be placed on free ground outside, for example for a porch.</description>
+    <graphicData>
+      <texPath>Things/Building/EaveLine/Thatch</texPath>
+      <color>(222, 186, 112)</color>
+    </graphicData>
+    <uiIconPath>Things/Building/EaveLine/Thatch_Icon</uiIconPath>
+    <uiIconColor>(222, 186, 112)</uiIconColor>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <WorkToBuild>135</WorkToBuild>
+      <Flammability>1.3</Flammability>
+      <Beauty>1</Beauty>
+      <MeditationFocusStrength>0.22</MeditationFocusStrength>
+      <Mass>1.5</Mass>
+    </statBases>
+    <costList>
+      <Hay>10</Hay>
+      <WoodLog>1</WoodLog>
+    </costList>
+  </ThingDef>
+  <ThingDef ParentName="BaseEaveLine">
+    <defName>AR_EaveLine_Shingle</defName>
+    <label>Shingled Eaves</label>
+    <description>Rows of split wooden shingles along the edge of the roof. Drag it along a wall: straight pieces, corners and diagonals are chosen automatically. Can also be placed on free ground outside, for example for a porch.</description>
+    <graphicData>
+      <texPath>Things/Building/EaveLine/Shingle</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/EaveLine/Shingle_Icon</uiIconPath>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>135</WorkToBuild>
+      <Flammability>1.0</Flammability>
+      <Beauty>2</Beauty>
+      <MeditationFocusStrength>0.22</MeditationFocusStrength>
+      <Mass>1.5</Mass>
+    </statBases>
+    <costStuffCount>5</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="BaseEaveLine">
+    <defName>AR_EaveLine_Slate</defName>
+    <label>Slate Eaves</label>
+    <description>Rows of thin slates along the edge of the roof. Drag it along a wall: straight pieces, corners and diagonals are chosen automatically. Can also be placed on free ground outside, for example for a porch.</description>
+    <graphicData>
+      <texPath>Things/Building/EaveLine/Slate</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/EaveLine/Slate_Icon</uiIconPath>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>135</WorkToBuild>
+      <Flammability>1.0</Flammability>
+      <Beauty>3</Beauty>
+      <MeditationFocusStrength>0.22</MeditationFocusStrength>
+      <Mass>1.5</Mass>
+    </statBases>
+    <costStuffCount>5</costStuffCount>
+    <stuffCategories>
+      <li>Stony</li>
+    </stuffCategories>
+  </ThingDef>
+</Defs>

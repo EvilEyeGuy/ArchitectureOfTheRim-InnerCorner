@@ -89,5 +89,5 @@ Roof view (optional)
 --------------------
 The roof view needs a pattern: RoofPatterns/MyEaves.png in your mod folder,
 64 x 384 px, same file name as the texture. It has 8 blocks of 64 x 48 px from
-top to bottom: N, NE, E, SE, S, SW, W, NW. Use a file from the RoofPatterns
+top to bottom: N, NE, E, SE, S, SW, W, NW. Use a file from the Common/RoofPatterns
 folder of this mod as a start. Without a pattern no roof is drawn.

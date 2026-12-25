@@ -1,0 +1,753 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--============================== BaseRoofBuilding ==============================-->
+  
+    
+	<ThingDef ParentName="BuildingBase" Name="BaseRafterBuilding" Abstract="True">
+		<designationCategory>Eaves</designationCategory>
+		<thingClass>Building</thingClass>
+		<category>Building</category>
+		<graphicData>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<damageData>
+			<enabled>false</enabled>
+			</damageData>
+		</graphicData>
+
+		<leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+		<altitudeLayer>MoteOverheadLow</altitudeLayer>
+		<castEdgeShadows>false</castEdgeShadows>
+		<passability>Standable</passability>
+		<blockWind>true</blockWind>
+		<fillPercent>0.25</fillPercent>
+		<coversFloor>false</coversFloor>
+		<tickerType>Never</tickerType>
+		<rotatable>true</rotatable>
+		<selectable>true</selectable>
+		<neverMultiSelect>false</neverMultiSelect>
+		<staticSunShadowHeight>0</staticSunShadowHeight>
+		<blockLight>false</blockLight>
+		<canOverlapZones>false</canOverlapZones>
+		<clearBuildingArea>false</clearBuildingArea>
+		<noRightClickDraftAttack>true</noRightClickDraftAttack>
+		<drawStyleCategory>Walls</drawStyleCategory>  
+		<terrainAffordanceNeeded Inherit="False"/>
+		
+		<fertility>0</fertility>
+		<building>
+			<isInert>true</isInert>
+			<ai_chillDestination>false</ai_chillDestination>
+			<isEdifice>true</isEdifice>   
+			<!-- <isAttachment>true</isAttachment>  -->
+		</building>
+		<damageMultipliers>
+			<li>
+				<damageDef>Bomb</damageDef>
+				<multiplier>2</multiplier>
+			</li>
+		</damageMultipliers>
+
+		<modExtensions Inherit="False">
+			<li MayRequire="owlchemist.perspectivebuildings" Class="Perspective.Offsetter">
+				<mirror>False</mirror>
+				<offsetType>Eight</offsetType>
+				<offsets>
+					<li>(0.5, 0, 0.5)</li>
+				</offsets>
+			</li>
+			<li MayRequire="EvilEyeGuy.WeatherReimagined" Class="WeatherReimagined.EaveExtension" />
+		</modExtensions>
+	</ThingDef>
+	
+	<ThingDef ParentName="BaseRafterBuilding" Name="BaseRoofBuilding" Abstract="True">
+		<canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+		<holdsRoof>false</holdsRoof>    
+		<building>
+			<isEdifice>false</isEdifice>
+		</building>
+	</ThingDef>
+  
+	<!--============================== Rafter ==============================-->
+  
+	<ThingDef ParentName="BaseRafterBuilding">
+	<defName>AR_Rafter</defName>
+	<label>Rafter</label>
+	<description>A Rafter capable of holding up a roof.</description>
+	<category>Building</category>
+	<holdsRoof>true</holdsRoof>   
+	<graphicData>
+		<graphicClass>Graphic_Multi</graphicClass>
+		<texPath>Things/Building/Rafter</texPath>
+		<drawSize>(3,3)</drawSize>
+	</graphicData>
+	<uiIconPath>Things/Building/Rafter_icon</uiIconPath>
+	<statBases>
+		<MaxHitPoints>300</MaxHitPoints>
+		<WorkToBuild>135</WorkToBuild>
+		<Flammability>1.0</Flammability>
+		<MeditationFocusStrength>0.22</MeditationFocusStrength>
+		<Mass>1.5</Mass>
+	</statBases>
+	<costStuffCount>5</costStuffCount>
+	<stuffCategories>
+		<li>Metallic</li>
+		<li>Woody</li>
+		<li>Stony</li>
+	</stuffCategories>
+	<placeWorkers>
+		<li>PlaceWorker_NotUnderRoof</li>
+	</placeWorkers>
+	</ThingDef>
+
+	<!--============================== Simple ==============================-->
+    
+	<ThingDef ParentName="BaseRoofBuilding">
+		<defName>AR_Eave</defName>
+		<label>Simple Eave</label>
+		<description>A Simple Eave for simple house. The most common eave you can see anywhere, can build from wood, metal, or any stone, but it don't look very impressive. (Can build on top of anything, doesn't need a support)</description>    
+		<category>Building</category>
+		<graphicData>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<texPath>Things/Building/Eave/Eave</texPath>
+			<drawSize>(3,3)</drawSize>
+			<!-- Sitzt auf dem Mauerfeld, die Grafik wird deshalb nicht mehr auf das Nachbarfeld gezeichnet. -->
+			<drawOffsetNorth>(0,0,-1)</drawOffsetNorth>
+			<drawOffsetSouth>(0,0,1)</drawOffsetSouth>
+			<drawOffsetEast>(-1,0,0)</drawOffsetEast>
+			<drawOffsetWest>(1,0,0)</drawOffsetWest>
+		</graphicData>
+		<uiIconPath>Things/Building/Eave_Icon</uiIconPath>
+		<statBases>
+			<MaxHitPoints>300</MaxHitPoints>
+			<WorkToBuild>135</WorkToBuild>
+			<Flammability>1.0</Flammability>
+			<Beauty>1</Beauty>
+			<MeditationFocusStrength>0.22</MeditationFocusStrength>
+		<Mass>1.5</Mass>
+		</statBases>
+		<costStuffCount>5</costStuffCount>
+		<stuffCategories>
+			<li>Metallic</li>
+			<li>Woody</li>
+			<li>Stony</li>
+		</stuffCategories>
+
+		<building>		
+			<relatedBuildCommands Inherit="False">
+				<li>AR_Eave</li>
+				<li>AR_Eave_half</li>
+				<li>AR_EaveCorner</li>
+				<li>AR_EaveInnerCorner</li>
+			</relatedBuildCommands>
+		</building>
+	</ThingDef>
+
+	<ThingDef ParentName="BaseRoofBuilding">
+		<defName>AR_Eave_half</defName>
+		<label>Eave (half)</label>
+		<description>A half Eave for your door conner and hallway. Can build on top of anything. (Placeholder to wait for better texture)</description>    
+		<category>Building</category>
+		<graphicData>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<texPath>Things/Building/Eave/Eave</texPath>
+			<drawSize>(3,1.5)</drawSize>
+			<!-- Sitzt auf dem Mauerfeld, die Grafik wird deshalb nicht mehr auf das Nachbarfeld gezeichnet. -->
+			<drawOffsetNorth>(0,0,-1)</drawOffsetNorth>
+			<drawOffsetSouth>(0,0,1)</drawOffsetSouth>
+			<drawOffsetEast>(-1,0,0)</drawOffsetEast>
+			<drawOffsetWest>(1,0,0)</drawOffsetWest>
+		</graphicData>
+		<uiIconPath>Things/Building/Eave_Icon</uiIconPath>
+		<statBases>
+			<MaxHitPoints>300</MaxHitPoints>
+			<WorkToBuild>135</WorkToBuild>
+			<Flammability>1.0</Flammability>
+			<Beauty>1</Beauty>
+			<MeditationFocusStrength>0.22</MeditationFocusStrength>
+			<Mass>1.5</Mass>
+		</statBases>
+		<costStuffCount>5</costStuffCount>
+		<stuffCategories>
+			<li>Metallic</li>
+			<li>Woody</li>
+			<li>Stony</li>
+		</stuffCategories>
+
+		<building>		
+			<relatedBuildCommands Inherit="False">
+				<li>AR_Eave</li>
+				<li>AR_Eave_half</li>
+				<li>AR_EaveCorner</li>
+				<li>AR_EaveInnerCorner</li>
+			</relatedBuildCommands>
+		</building>
+	</ThingDef>
+  	
+	<ThingDef ParentName="BaseRoofBuilding">
+		<defName>AR_EaveInnerCorner</defName>
+		<label>inner corner (2x2 simple)</label>
+		<description>An Inner Corner Eave. (Can build on top of anything, doesn't need a support)</description>
+		<category>Building</category>
+		<graphicData>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<texPath>Things/Building/Eave/Eave-corner-inner</texPath>
+			<drawSize>(3,3)</drawSize>
+		</graphicData>
+		<uiIconPath>Things/Building/Eave/Eave-corner-inner_south</uiIconPath>
+		<statBases>
+			<MaxHitPoints>450</MaxHitPoints>
+			<WorkToBuild>175</WorkToBuild>
+			<Flammability>1.0</Flammability>
+			<Beauty>1</Beauty>
+			<MeditationFocusStrength>0.22</MeditationFocusStrength>
+			<Mass>1.5</Mass>
+		</statBases>
+		<costStuffCount>5</costStuffCount>
+		<stuffCategories>
+			<li>Metallic</li>
+			<li>Woody</li>
+			<li>Stony</li>
+		</stuffCategories>
+
+		<building>		
+			<relatedBuildCommands Inherit="False">
+				<li>AR_Eave</li>
+				<li>AR_Eave_half</li>
+				<li>AR_EaveCorner</li>
+				<li>AR_EaveInnerCorner</li>
+			</relatedBuildCommands>
+		</building>
+	</ThingDef>
+
+	<ThingDef ParentName="BaseRoofBuilding">
+		<defName>AR_EaveCorner</defName>
+		<label>Corner Eave (outer)</label>
+		<description>A Corner Eave for fill the gap. (Can build on top of anything, doesn't need a support)</description>
+		<category>Building</category>
+		<graphicData>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<texPath>Things/Building/Eavecorrner/Eavecornerout</texPath>
+			<drawSize>(3,3)</drawSize>
+		</graphicData>
+		<uiIconPath>Things/Building/Eavecornerout_Icon</uiIconPath>
+		<statBases>
+			<MaxHitPoints>300</MaxHitPoints>
+			<WorkToBuild>135</WorkToBuild>
+			<Flammability>1.0</Flammability>
+			<Beauty>1</Beauty>
+			<MeditationFocusStrength>0.22</MeditationFocusStrength>
+			<Mass>1.5</Mass>
+		</statBases>
+		<costStuffCount>5</costStuffCount>
+		<stuffCategories>
+			<li>Metallic</li>
+			<li>Woody</li>
+			<li>Stony</li>
+		</stuffCategories>
+
+		<building>		
+			<relatedBuildCommands Inherit="False">
+				<li>AR_Eave</li>
+				<li>AR_Eave_half</li>
+				<li>AR_EaveCorner</li>
+				<li>AR_EaveInnerCorner</li>
+			</relatedBuildCommands>
+		</building>
+	</ThingDef>
+	
+	<!--ThingDef ParentName="BaseRoofBuilding">
+		<defName>AR_EaveOuterCornerSmall</defName>
+		<label>outer corner (1x1 simple)</label>
+		<description>An outer corner eave. (Can build on top of anything, doesn't need a support)</description>
+		<category>Building</category>
+		<altitudeLayer>MoteOverhead</altitudeLayer>
+		<graphicData>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<texPath>Things/Building/Eave/Eave-corner-outersmall</texPath>
+			<drawSize>(3,3)</drawSize>
+		</graphicData>
+		<uiIconPath>Things/Building/Eave/Eave-corner-outersmall_south</uiIconPath>
+		<statBases>
+			<MaxHitPoints>450</MaxHitPoints>
+			<WorkToBuild>175</WorkToBuild>
+			<Flammability>1.0</Flammability>
+			<Beauty>1</Beauty>
+			<MeditationFocusStrength>0.22</MeditationFocusStrength>
+			<Mass>1.5</Mass>
+		</statBases>
+		<costStuffCount>5</costStuffCount>
+		<stuffCategories>
+			<li>Woody</li>
+		</stuffCategories>
+	</ThingDef-->
+
+   <!--============================== Stony ==============================-->
+
+	<ThingDef ParentName="BaseRoofBuilding">
+		<defName>AR_EaveStony</defName>
+		<label>Stony Eave</label>
+		<description>An impressive Eave for temple or a decent house. (Can build on top of anything, doesn't need a support)</description>
+		<category>Building</category>
+		<graphicData>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<texPath>Things/Building/stonyEave/stonyEave</texPath>
+			<drawSize>(3,3)</drawSize>
+			<!-- Sitzt auf dem Mauerfeld, die Grafik wird deshalb nicht mehr auf das Nachbarfeld gezeichnet. -->
+			<drawOffsetNorth>(0,0,-1)</drawOffsetNorth>
+			<drawOffsetSouth>(0,0,1)</drawOffsetSouth>
+			<drawOffsetEast>(-1,0,0)</drawOffsetEast>
+			<drawOffsetWest>(1,0,0)</drawOffsetWest>
+		</graphicData>
+		<uiIconPath>Things/Building/stonyEave_Icon</uiIconPath>
+		<statBases>
+			<MaxHitPoints>300</MaxHitPoints>
+			<WorkToBuild>135</WorkToBuild>
+			<Flammability>1.0</Flammability>
+			<Beauty>3</Beauty>
+			<MeditationFocusStrength>0.22</MeditationFocusStrength>
+			<Mass>1.5</Mass>
+		</statBases>
+		<costStuffCount>5</costStuffCount>
+		<stuffCategories>
+			<li>Stony</li>
+		</stuffCategories>
+
+		<building>		
+			<relatedBuildCommands Inherit="False">
+				<li>AR_EaveStony</li>
+				<li>AR_EaveStony_half</li>
+				<li>AR_StonyEaveInnerCornerSmall</li>
+				<li>AR_StonyEaveOuterCornerSmall</li>
+				<li>AR_StonyEaveInnerCorner</li>
+				<li>AR_StonyEaveOuterCorner</li>
+			</relatedBuildCommands>
+		</building>
+	</ThingDef>
+
+	<ThingDef ParentName="BaseRoofBuilding">
+		<defName>AR_EaveStony_half</defName>
+		<label>Stony Eave (half)</label>
+		<description>A half Eave for your door conner and hallway. Can build on top of anything. (Placeholder to wait for better texture)</description>
+		<category>Building</category>
+		<graphicData>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<texPath>Things/Building/stonyEave/stonyEave</texPath>
+			<drawSize>(3,1.5)</drawSize>
+			<!-- Sitzt auf dem Mauerfeld, die Grafik wird deshalb nicht mehr auf das Nachbarfeld gezeichnet. -->
+			<drawOffsetNorth>(0,0,-1)</drawOffsetNorth>
+			<drawOffsetSouth>(0,0,1)</drawOffsetSouth>
+			<drawOffsetEast>(-1,0,0)</drawOffsetEast>
+			<drawOffsetWest>(1,0,0)</drawOffsetWest>
+		</graphicData>
+		<uiIconPath>Things/Building/stonyEave_Icon</uiIconPath>
+		<statBases>
+			<MaxHitPoints>300</MaxHitPoints>
+			<WorkToBuild>135</WorkToBuild>
+			<Flammability>1.0</Flammability>
+			<Beauty>3</Beauty>
+			<MeditationFocusStrength>0.22</MeditationFocusStrength>
+			<Mass>1.5</Mass>
+		</statBases>
+		<costStuffCount>5</costStuffCount>
+		<stuffCategories>
+			<li>Stony</li>
+		</stuffCategories>
+
+		<building>		
+			<relatedBuildCommands Inherit="False">
+				<li>AR_EaveStony</li>
+				<li>AR_EaveStony_half</li>
+				<li>AR_StonyEaveInnerCornerSmall</li>
+				<li>AR_StonyEaveOuterCornerSmall</li>
+				<li>AR_StonyEaveInnerCorner</li>
+				<li>AR_StonyEaveOuterCorner</li>
+			</relatedBuildCommands>
+		</building>
+	</ThingDef>
+  
+	<ThingDef ParentName="BaseRoofBuilding">
+		<defName>AR_StonyEaveInnerCornerSmall</defName>
+		<label>inner corner (1x1 stony) </label>
+		<description>An Inner Corner Eave. (Can build on top of anything, doesn't need a support)</description>
+		<category>Building</category>
+		<altitudeLayer>MoteOverhead</altitudeLayer>
+		<graphicData>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<texPath>Things/Building/stonyEave/stonyEave-innercornersmall</texPath>
+			<drawSize>(3,3)</drawSize>
+			<!-- Sitzt auf dem Mauerfeld, die Grafik wird deshalb nicht mehr auf das Nachbarfeld gezeichnet. -->
+			<drawOffsetNorth>(0,0,1)</drawOffsetNorth>
+			<drawOffsetSouth>(0,0,-1)</drawOffsetSouth>
+			<drawOffsetEast>(1,0,0)</drawOffsetEast>
+			<drawOffsetWest>(-1,0,0)</drawOffsetWest>
+		</graphicData>
+		<uiIconPath>Things/Building/stonyEave/stonyEave-innercornersmall_south</uiIconPath>
+		<statBases>
+			<MaxHitPoints>450</MaxHitPoints>
+			<WorkToBuild>175</WorkToBuild>
+			<Flammability>1.0</Flammability>
+			<Beauty>1</Beauty>
+			<MeditationFocusStrength>0.22</MeditationFocusStrength>
+			<Mass>1.5</Mass>
+		</statBases>
+		<costStuffCount>5</costStuffCount>
+		<stuffCategories>
+			<li>Stony</li>
+		</stuffCategories>
+
+		<building>		
+			<relatedBuildCommands Inherit="False">
+				<li>AR_EaveStony</li>
+				<li>AR_EaveStony_half</li>
+				<li>AR_StonyEaveInnerCornerSmall</li>
+				<li>AR_StonyEaveOuterCornerSmall</li>
+				<li>AR_StonyEaveInnerCorner</li>
+				<li>AR_StonyEaveOuterCorner</li>
+			</relatedBuildCommands>
+		</building>
+	</ThingDef>
+	
+	<ThingDef ParentName="BaseRoofBuilding">
+		<defName>AR_StonyEaveOuterCornerSmall</defName>
+		<label>outer corner (1x1 stony)</label>
+		<description>An outer corner eave. (Can build on top of anything, doesn't need a support)</description>
+		<category>Building</category>
+		<altitudeLayer>Skyfaller</altitudeLayer>
+		<graphicData>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<texPath>Things/Building/stonyEave/stonyEave-outercornersmall</texPath>
+			<drawSize>(3,3)</drawSize>
+		</graphicData>
+		<uiIconPath>Things/Building/stonyEave/stonyEave-outercornersmall_south</uiIconPath>
+		<statBases>
+			<MaxHitPoints>450</MaxHitPoints>
+			<WorkToBuild>175</WorkToBuild>
+			<Flammability>1.0</Flammability>
+			<Beauty>1</Beauty>
+			<MeditationFocusStrength>0.22</MeditationFocusStrength>
+			<Mass>1.5</Mass>
+		</statBases>
+		<costStuffCount>5</costStuffCount>
+		<stuffCategories>
+			<li>Stony</li>
+		</stuffCategories>
+
+		<building>		
+			<relatedBuildCommands Inherit="False">
+				<li>AR_EaveStony</li>
+				<li>AR_EaveStony_half</li>
+				<li>AR_StonyEaveInnerCornerSmall</li>
+				<li>AR_StonyEaveOuterCornerSmall</li>
+				<li>AR_StonyEaveInnerCorner</li>
+				<li>AR_StonyEaveOuterCorner</li>
+			</relatedBuildCommands>
+		</building>
+	</ThingDef>
+
+	<ThingDef ParentName="BaseRoofBuilding">
+		<defName>AR_StonyEaveInnerCorner</defName>
+		<label>inner corner (2x2 stony)</label>
+		<description>An Inner Corner Eave. (Can build on top of anything, doesn't need a support)</description>
+		<category>Building</category>
+		<graphicData>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<texPath>Things/Building/stonyEave/stonyEave-innercorner</texPath>
+			<drawSize>(3,3)</drawSize>
+		</graphicData>
+		<uiIconPath>Things/Building/stonyEave/stonyEave-innercorner_south</uiIconPath>
+		<statBases>
+			<MaxHitPoints>450</MaxHitPoints>
+			<WorkToBuild>175</WorkToBuild>
+			<Flammability>1.0</Flammability>
+			<Beauty>1</Beauty>
+			<MeditationFocusStrength>0.22</MeditationFocusStrength>
+			<Mass>1.5</Mass>
+		</statBases>
+		<costStuffCount>5</costStuffCount>
+		<stuffCategories>
+			<li>Stony</li>
+		</stuffCategories>
+		<building>		
+			<relatedBuildCommands Inherit="False">
+				<li>AR_EaveStony</li>
+				<li>AR_EaveStony_half</li>
+				<li>AR_StonyEaveInnerCornerSmall</li>
+				<li>AR_StonyEaveOuterCornerSmall</li>
+				<li>AR_StonyEaveInnerCorner</li>
+				<li>AR_StonyEaveOuterCorner</li>
+			</relatedBuildCommands>
+		</building>
+	</ThingDef>
+		
+	<ThingDef ParentName="BaseRoofBuilding">
+		<defName>AR_StonyEaveOuterCorner</defName>
+		<label>outer corner (2x2 stony)</label>
+		<description>An outer corner eave. (Can build on top of anything, doesn't need a support)</description>
+		<category>Building</category>
+		<graphicData>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<texPath>Things/Building/stonyEave/stonyEave-outercorner</texPath>
+			<drawSize>(3,3)</drawSize>
+		</graphicData>
+		<uiIconPath>Things/Building/stonyEave/stonyEave-outercorner_south</uiIconPath>
+		<statBases>
+			<MaxHitPoints>450</MaxHitPoints>
+			<WorkToBuild>175</WorkToBuild>
+			<Flammability>1.0</Flammability>
+			<Beauty>1</Beauty>
+			<MeditationFocusStrength>0.22</MeditationFocusStrength>
+			<Mass>1.5</Mass>
+		</statBases>
+		<costStuffCount>5</costStuffCount>
+		<stuffCategories>
+			<li>Stony</li>
+		</stuffCategories>
+
+		<building>		
+			<relatedBuildCommands Inherit="False">
+				<li>AR_EaveStony</li>
+				<li>AR_EaveStony_half</li>
+				<li>AR_StonyEaveInnerCornerSmall</li>
+				<li>AR_StonyEaveOuterCornerSmall</li>
+				<li>AR_StonyEaveInnerCorner</li>
+				<li>AR_StonyEaveOuterCorner</li>
+			</relatedBuildCommands>
+		</building>
+	</ThingDef>
+
+   <!--============================== Woody ==============================-->
+
+	<ThingDef ParentName="BaseRoofBuilding">
+		<defName>AR_EaveWoody</defName>
+		<label>Woody Eave</label>
+		<description>A Wooden Eave for temple or simple house, it cheap and look neat. (Can build on top of anything, doesn't need a support)</description>
+		<category>Building</category>
+		<graphicData>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<texPath>Things/Building/woodyEave/woodyEave</texPath>
+			<drawSize>(3,3)</drawSize>
+			<!-- Sitzt auf dem Mauerfeld, die Grafik wird deshalb nicht mehr auf das Nachbarfeld gezeichnet. -->
+			<drawOffsetNorth>(0,0,-1)</drawOffsetNorth>
+			<drawOffsetSouth>(0,0,1)</drawOffsetSouth>
+			<drawOffsetEast>(-1,0,0)</drawOffsetEast>
+			<drawOffsetWest>(1,0,0)</drawOffsetWest>
+		</graphicData>
+		<uiIconPath>Things/Building/woodyEave_Icon</uiIconPath>
+		<statBases>
+			<MaxHitPoints>300</MaxHitPoints>
+			<WorkToBuild>135</WorkToBuild>
+			<Flammability>1.0</Flammability>
+			<Beauty>2</Beauty>
+			<MeditationFocusStrength>0.22</MeditationFocusStrength>
+			<Mass>1.5</Mass>
+		</statBases>
+		<costStuffCount>5</costStuffCount>
+		<stuffCategories>
+			<li>Woody</li>
+		</stuffCategories>
+
+		<building>		
+			<relatedBuildCommands Inherit="False">
+				<li>AR_EaveWoody</li>
+				<li>AR_EaveWoody_half</li>
+				<li>AR_WoodyEaveInnerCornerSmall</li>
+				<li>AR_WoodyEaveOuterCornerSmall</li>
+				<li>AR_WoodyEaveInnerCorner</li>
+				<li>AR_WoodyEaveOuterCorner</li>
+			</relatedBuildCommands>
+		</building>
+	</ThingDef> 
+	
+	<ThingDef ParentName="BaseRoofBuilding">
+		<defName>AR_EaveWoody_half</defName>
+		<label>Woody Eave (half)</label>
+		<description>A half Eave for your door conner and hallway. Can build on top of anything. (Placeholder to wait for better texture)</description>
+		<category>Building</category>
+		<graphicData>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<texPath>Things/Building/woodyEave/woodyEave</texPath>
+			<drawSize>(3,1.5)</drawSize>
+			<!-- Sitzt auf dem Mauerfeld, die Grafik wird deshalb nicht mehr auf das Nachbarfeld gezeichnet. -->
+			<drawOffsetNorth>(0,0,-1)</drawOffsetNorth>
+			<drawOffsetSouth>(0,0,1)</drawOffsetSouth>
+			<drawOffsetEast>(-1,0,0)</drawOffsetEast>
+			<drawOffsetWest>(1,0,0)</drawOffsetWest>
+		</graphicData>
+		<uiIconPath>Things/Building/woodyEave_Icon</uiIconPath>
+		<statBases>
+			<MaxHitPoints>300</MaxHitPoints>
+			<WorkToBuild>135</WorkToBuild>
+			<Flammability>1.0</Flammability>
+			<Beauty>1</Beauty>
+			<MeditationFocusStrength>0.22</MeditationFocusStrength>
+			<Mass>1.5</Mass>
+		</statBases>
+		<costStuffCount>5</costStuffCount>
+		<stuffCategories>
+			<li>Woody</li>
+		</stuffCategories>
+
+		<building>		
+			<relatedBuildCommands Inherit="False">
+				<li>AR_EaveWoody</li>
+				<li>AR_EaveWoody_half</li>
+				<li>AR_WoodyEaveInnerCornerSmall</li>
+				<li>AR_WoodyEaveOuterCornerSmall</li>
+				<li>AR_WoodyEaveInnerCorner</li>
+				<li>AR_WoodyEaveOuterCorner</li>
+			</relatedBuildCommands>
+		</building>
+	</ThingDef>  
+
+	<ThingDef ParentName="BaseRoofBuilding">
+		<defName>AR_WoodyEaveInnerCornerSmall</defName>
+		<label>inner corner (1x1 woody)</label>
+		<description>An Inner Corner Eave. (Can build on top of anything, doesn't need a support)</description>
+		<category>Building</category>
+		<altitudeLayer>MoteOverhead</altitudeLayer>
+		<graphicData>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<texPath>Things/Building/woodyEave/woodyEave-innercornersmall</texPath>
+			<drawSize>(3,3)</drawSize>
+			<!-- Sitzt auf dem Mauerfeld, die Grafik wird deshalb nicht mehr auf das Nachbarfeld gezeichnet. -->
+			<drawOffsetNorth>(0,0,1)</drawOffsetNorth>
+			<drawOffsetSouth>(0,0,-1)</drawOffsetSouth>
+			<drawOffsetEast>(1,0,0)</drawOffsetEast>
+			<drawOffsetWest>(-1,0,0)</drawOffsetWest>
+		</graphicData>
+		<uiIconPath>Things/Building/woodyEave/woodyEave-innercornersmall_south</uiIconPath>
+		<statBases>
+			<MaxHitPoints>450</MaxHitPoints>
+			<WorkToBuild>175</WorkToBuild>
+			<Flammability>1.0</Flammability>
+			<Beauty>1</Beauty>
+			<MeditationFocusStrength>0.22</MeditationFocusStrength>
+			<Mass>1.5</Mass>
+		</statBases>
+		<costStuffCount>5</costStuffCount>
+		<stuffCategories>
+			<li>Woody</li>
+		</stuffCategories>
+
+		<building>		
+			<relatedBuildCommands Inherit="False">
+				<li>AR_EaveWoody</li>
+				<li>AR_EaveWoody_half</li>
+				<li>AR_WoodyEaveInnerCornerSmall</li>
+				<li>AR_WoodyEaveOuterCornerSmall</li>
+				<li>AR_WoodyEaveInnerCorner</li>
+				<li>AR_WoodyEaveOuterCorner</li>
+			</relatedBuildCommands>
+		</building>
+	</ThingDef>
+
+	<ThingDef ParentName="BaseRoofBuilding">
+		<defName>AR_WoodyEaveOuterCornerSmall</defName>
+		<label>outer corner (1x1 woody)</label>
+		<description>An outer corner eave. (Can build on top of anything, doesn't need a support)</description>
+		<category>Building</category>
+		<altitudeLayer>Skyfaller</altitudeLayer>
+		<graphicData>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<texPath>Things/Building/woodyEave/woodyEave-outercornersmall</texPath>
+			<drawSize>(3,3)</drawSize>
+		</graphicData>
+		<uiIconPath>Things/Building/woodyEave/woodyEave-outercornersmall_south</uiIconPath>
+		<statBases>
+			<MaxHitPoints>450</MaxHitPoints>
+			<WorkToBuild>175</WorkToBuild>
+			<Flammability>1.0</Flammability>
+			<Beauty>1</Beauty>
+			<MeditationFocusStrength>0.22</MeditationFocusStrength>
+			<Mass>1.5</Mass>
+		</statBases>
+		<costStuffCount>5</costStuffCount>
+		<stuffCategories>
+			<li>Woody</li>
+		</stuffCategories>
+
+		<building>		
+			<relatedBuildCommands Inherit="False">
+				<li>AR_EaveWoody</li>
+				<li>AR_EaveWoody_half</li>
+				<li>AR_WoodyEaveInnerCornerSmall</li>
+				<li>AR_WoodyEaveOuterCornerSmall</li>
+				<li>AR_WoodyEaveInnerCorner</li>
+				<li>AR_WoodyEaveOuterCorner</li>
+			</relatedBuildCommands>
+		</building>
+	</ThingDef>
+	
+	<ThingDef ParentName="BaseRoofBuilding">
+		<defName>AR_WoodyEaveInnerCorner</defName>
+		<label>inner corner (2x2 woody)</label>
+		<description>An Inner Corner Eave. (Can build on top of anything, doesn't need a support)</description>
+		<category>Building</category>
+		<graphicData>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<texPath>Things/Building/woodyEave/woodyEave-innercorner</texPath>
+			<drawSize>(3,3)</drawSize>
+		</graphicData>
+		<uiIconPath>Things/Building/woodyEave/woodyEave-innercorner_south</uiIconPath>
+		<statBases>
+			<MaxHitPoints>450</MaxHitPoints>
+			<WorkToBuild>175</WorkToBuild>
+			<Flammability>1.0</Flammability>
+			<Beauty>1</Beauty>
+			<MeditationFocusStrength>0.22</MeditationFocusStrength>
+			<Mass>1.5</Mass>
+		</statBases>
+		<costStuffCount>5</costStuffCount>
+		<stuffCategories>
+			<li>Woody</li>
+		</stuffCategories>
+
+		<building>		
+			<relatedBuildCommands Inherit="False">
+				<li>AR_EaveWoody</li>
+				<li>AR_EaveWoody_half</li>
+				<li>AR_WoodyEaveInnerCornerSmall</li>
+				<li>AR_WoodyEaveOuterCornerSmall</li>
+				<li>AR_WoodyEaveInnerCorner</li>
+				<li>AR_WoodyEaveOuterCorner</li>
+			</relatedBuildCommands>
+		</building>
+	</ThingDef>
+		
+	<ThingDef ParentName="BaseRoofBuilding">
+		<defName>AR_WoodyEaveOuterCorner</defName>
+		<label>outer corner (2x2 woody)</label>
+		<description>An outer corner eave. (Can build on top of anything, doesn't need a support)</description>
+		<category>Building</category>
+		<graphicData>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<texPath>Things/Building/woodyEave/woodyEave-outercorner</texPath>
+			<drawSize>(3,3)</drawSize>
+		</graphicData>
+		<uiIconPath>Things/Building/woodyEave/woodyEave-outercorner_south</uiIconPath>
+		<statBases>
+			<MaxHitPoints>450</MaxHitPoints>
+			<WorkToBuild>175</WorkToBuild>
+			<Flammability>1.0</Flammability>
+			<Beauty>1</Beauty>
+			<MeditationFocusStrength>0.22</MeditationFocusStrength>
+			<Mass>1.5</Mass>
+		</statBases>
+		<costStuffCount>5</costStuffCount>
+		<stuffCategories>
+			<li>Woody</li>
+		</stuffCategories>
+
+		<building>		
+			<relatedBuildCommands Inherit="False">
+				<li>AR_EaveWoody</li>
+				<li>AR_EaveWoody_half</li>
+				<li>AR_WoodyEaveInnerCornerSmall</li>
+				<li>AR_WoodyEaveOuterCornerSmall</li>
+				<li>AR_WoodyEaveInnerCorner</li>
+				<li>AR_WoodyEaveOuterCorner</li>
+			</relatedBuildCommands>
+		</building>
+	</ThingDef>
+</Defs>

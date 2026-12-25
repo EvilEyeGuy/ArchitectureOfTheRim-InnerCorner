@@ -2,23 +2,30 @@
 <LanguageData>
 
   <EEG_Eaves_UseOldPieces>Use the old eave pieces</EEG_Eaves_UseOldPieces>
-  <EEG_Eaves_UseOldPiecesTip>On: the build menu shows the old single pieces again, which you place and turn by hand. The new eaves and Auto eaves are hidden. Off: the new eaves are back. Eaves that are already built stay as they are. Takes effect immediately.</EEG_Eaves_UseOldPiecesTip>
+  <EEG_Eaves_UseOldPiecesTip>On: the build menu shows the old single pieces again, which you place and turn by hand. Auto eaves uses the old pieces as well. The new eaves are hidden. Off: the new eaves are back. Eaves that are already built stay as they are. Takes effect immediately.</EEG_Eaves_UseOldPiecesTip>
 
   <EEG_Eaves_RestoreOld>Restore the old eave position</EEG_Eaves_RestoreOld>
   <EEG_Eaves_RestoreOldTip>Eaves are now placed on the wall tile itself. In a colony built before this update the eaves still stand in front of the wall, so they will look shifted by one tile. Turn this on to draw them the old way again and keep playing without rebuilding anything.</EEG_Eaves_RestoreOldTip>
 
   <EEG_Eaves_Note>The setting takes effect immediately, no restart needed. Nothing is moved or rebuilt, only the way the eaves are drawn changes. Corner pieces are unaffected, they already sat on the wall tile.</EEG_Eaves_Note>
 
-  <EEG_Eaves_ShowNoticeAgain>Show this notice again</EEG_Eaves_ShowNoticeAgain>
-
-  <EEG_Eaves_NoticeTitle>Architecture of the Rim</EEG_Eaves_NoticeTitle>
-  <EEG_Eaves_Notice>Architecture of the Rim has been updated and the position of the eaves has changed. They can now be placed directly on top of a wall, so you can build fields, structures and stockpiles "underneath" them.\n\nIf you do not want to rebuild everything, you can undo this change in the mod settings: Options &gt; Mod options &gt; Architecture of the Rim.</EEG_Eaves_Notice>
-  <EEG_Eaves_NoticeKeep>Sounds good</EEG_Eaves_NoticeKeep>
-  <EEG_Eaves_NoticeRestore>Undo it now</EEG_Eaves_NoticeRestore>
-  <EEG_Eaves_Restored>Eaves are drawn the old way again.</EEG_Eaves_Restored>
+  <EEG_Eaves_ShowNews>Show the news</EEG_Eaves_ShowNews>
+  <EEG_News_Title>Architecture of the Rim: New eaves</EEG_News_Title>
+  <EEG_News_Eaves_Title>New eaves</EEG_News_Eaves_Title>
+  <EEG_News_Eaves>Eaves are now dragged over a wall. Straight parts, corners and diagonals are chosen automatically. There are 6 styles: simple, tiles, wood, thatch, shingles and slate.\n\nAuto eaves places them around a whole building: choose a style and a material, then click a wall.</EEG_News_Eaves>
+  <EEG_News_Diagonals_Title>Diagonal eaves</EEG_News_Diagonals_Title>
+  <EEG_News_Diagonals>Eaves turn diagonal where the wall has a step. You can turn this off in the settings, or for one building with the Square corners button.</EEG_News_Diagonals>
+  <EEG_News_Porches_Title>Porches</EEG_News_Porches_Title>
+  <EEG_News_Porches>Outside, eaves can also be dragged over free ground, for example for porches, verandas and pavilions.</EEG_News_Porches>
+  <EEG_News_Roofs_Title>Roof view (experimental)</EEG_News_Roofs_Title>
+  <EEG_News_Roofs>Draws roofs over houses with eaves on all sides. Off by default, you can turn it on in the settings.</EEG_News_Roofs>
+  <EEG_News_Old_Title>Old eave pieces</EEG_News_Old_Title>
+  <EEG_News_Old>Eaves you have already built stay as they are. If you prefer the old single pieces, turn on "Use the old eave pieces" in the settings. They are then back in the build menu, and Auto eaves uses them as well.</EEG_News_Old>
+  <EEG_News_Close>Close</EEG_News_Close>
 
   <EEG_AutoEaves_Label>Auto eaves</EEG_AutoEaves_Label>
   <EEG_AutoEaves_Desc>Choose eave style and material, then click a wall. Eave blueprints are placed around the whole building. Corners and diagonals are chosen automatically. Inner walls get none.</EEG_AutoEaves_Desc>
+  <EEG_AutoEaves_DescOld>Choose eave style and material, then click a wall. Blueprints of the old eave pieces are placed around the whole building, with matching corners. Inner walls get none.</EEG_AutoEaves_DescOld>
   <EEG_AutoEaves_Simple>Simple</EEG_AutoEaves_Simple>
   <EEG_AutoEaves_Stony>Stony</EEG_AutoEaves_Stony>
   <EEG_AutoEaves_Woody>Woody</EEG_AutoEaves_Woody>
