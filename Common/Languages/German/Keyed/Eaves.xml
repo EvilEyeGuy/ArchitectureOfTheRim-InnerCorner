@@ -1,8 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <EEG_Eaves_UseOldPieces>Alte Traufenteile verwenden</EEG_Eaves_UseOldPieces>
-  <EEG_Eaves_UseOldPiecesTip>An: Im Baumenü stehen wieder die alten Einzelteile, die du von Hand setzt und drehst. Auch „Traufen automatisch“ setzt dann die alten Teile. Die neuen Traufen sind ausgeblendet. Aus: Die neuen Traufen sind wieder da. Schon gebaute Traufen bleiben, wie sie sind. Wirkt sofort.</EEG_Eaves_UseOldPiecesTip>
+  <EEG_Manual_Setting>Traufen von Hand setzen</EEG_Manual_Setting>
+  <EEG_Manual_SettingTip>An: Im Baumenü stehen je Traufenart 4 Knöpfe: Gerade, Ecke, Schräge und schräge Ecke. Du bestimmst die Richtung selbst und kannst die Stücke überall setzen, auch in Räumen. „Traufen automatisch“ bleibt verfügbar. Aus: Du ziehst Traufen über eine Mauer, und die Stücke ergeben sich von selbst. Schon gebaute Traufen bleiben, wie sie sind. Wirkt sofort.</EEG_Manual_SettingTip>
+  <EEG_Manual_Straight>{0}: Gerade</EEG_Manual_Straight>
+  <EEG_Manual_Corner>{0}: Ecke</EEG_Manual_Corner>
+  <EEG_Manual_Diagonal>{0}: Schräge</EEG_Manual_Diagonal>
+  <EEG_Manual_DiagonalCorner>{0}: schräge Ecke</EEG_Manual_DiagonalCorner>
+  <EEG_Manual_StraightDesc>Ein gerades Stück, von Hand gesetzt.</EEG_Manual_StraightDesc>
+  <EEG_Manual_CornerDesc>Eine Außen- oder Innenecke oder ein Mauerende, von Hand gesetzt.</EEG_Manual_CornerDesc>
+  <EEG_Manual_DiagonalDesc>Ein schräges Stück, von Hand gesetzt.</EEG_Manual_DiagonalDesc>
+  <EEG_Manual_DiagonalCornerDesc>Eine Ecke zwischen einer Schräge und dem nächsten Stück, außen oder innen, von Hand gesetzt.</EEG_Manual_DiagonalCornerDesc>
+  <EEG_Manual_Keys>{0} und {1} wechseln zum vorigen und nächsten Stück. Du kannst ein Stück auch unten links in der Auswahl anklicken. Setzt du es auf eine Traufe gleicher Art und gleichen Materials, ändert sich diese ohne Neubau.</EEG_Manual_Keys>
 
   <EEG_Eaves_RestoreOld>Alte Position der Traufen wiederherstellen</EEG_Eaves_RestoreOld>
   <EEG_Eaves_RestoreOldTip>Traufen werden jetzt auf dem Mauerfeld selbst platziert. In einer Kolonie, die vor diesem Update gebaut wurde, stehen sie weiterhin vor der Mauer und sehen dadurch um ein Feld verschoben aus. Mit dieser Option werden sie wieder wie frueher gezeichnet und du kannst weiterspielen, ohne etwas neu zu bauen.</EEG_Eaves_RestoreOldTip>
@@ -19,13 +28,12 @@
   <EEG_News_Porches>Draußen kannst du Traufen auch über freie Felder ziehen, zum Beispiel für Vordächer, Veranden und Pavillons.</EEG_News_Porches>
   <EEG_News_Roofs_Title>Dachansicht (experimentell)</EEG_News_Roofs_Title>
   <EEG_News_Roofs>Zeichnet Dächer über Häuser, die rundherum Traufen haben. Ab Werk aus, einschalten kannst du sie in den Einstellungen.</EEG_News_Roofs>
-  <EEG_News_Old_Title>Alte Traufenteile</EEG_News_Old_Title>
-  <EEG_News_Old>Schon gebaute Traufen bleiben, wie sie sind. Wenn dir die alten Einzelteile lieber sind, schalte in den Einstellungen „Alte Traufenteile verwenden“ ein. Dann stehen sie wieder im Baumenü, und auch „Traufen automatisch“ setzt sie.</EEG_News_Old>
+  <EEG_News_Old_Title>Traufen von Hand</EEG_News_Old_Title>
+  <EEG_News_Old>Wenn du jedes Stück selbst bestimmen willst, schalte in den Einstellungen „Traufen von Hand setzen“ ein. Dann hat das Baumenü für jede Art einen Knopf für Geraden, Ecken, Schrägen und schräge Ecken.\n\nSchon gebaute Traufen bleiben, wie sie sind.</EEG_News_Old>
   <EEG_News_Close>Schließen</EEG_News_Close>
 
   <EEG_AutoEaves_Label>Traufen automatisch</EEG_AutoEaves_Label>
   <EEG_AutoEaves_Desc>Traufenart und Material wählen, dann auf eine Mauer klicken. Rund um das ganze Gebäude werden Traufen als Bauplan gesetzt. Ecken und Schrägen ergeben sich von selbst. Innenwände bekommen keine.</EEG_AutoEaves_Desc>
-  <EEG_AutoEaves_DescOld>Traufenart und Material wählen, dann auf eine Mauer klicken. Rund um das ganze Gebäude werden die alten Traufenteile als Bauplan gesetzt, mit passenden Ecken. Innenwände bekommen keine.</EEG_AutoEaves_DescOld>
   <EEG_AutoEaves_Simple>Einfach</EEG_AutoEaves_Simple>
   <EEG_AutoEaves_Stony>Stein</EEG_AutoEaves_Stony>
   <EEG_AutoEaves_Woody>Holz</EEG_AutoEaves_Woody>
