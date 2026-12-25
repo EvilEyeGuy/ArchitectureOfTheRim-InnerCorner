@@ -97,6 +97,7 @@
       <color>(222, 186, 112)</color>
     </graphicData>
     <uiIconPath>Things/Building/EaveLine/Thatch_Icon</uiIconPath>
+    <uiIconColor>(222, 186, 112)</uiIconColor>
     <statBases>
       <MaxHitPoints>150</MaxHitPoints>
       <WorkToBuild>135</WorkToBuild>

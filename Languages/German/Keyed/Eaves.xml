@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <EEG_Eaves_UseOldPieces>Alte Traufenteile verwenden</EEG_Eaves_UseOldPieces>
+  <EEG_Eaves_UseOldPiecesTip>An: Im Baumenü stehen wieder die alten Einzelteile, die du von Hand setzt und drehst. Die neuen Traufen und „Traufen automatisch“ sind ausgeblendet. Aus: Die neuen Traufen sind wieder da. Schon gebaute Traufen bleiben, wie sie sind. Wirkt sofort.</EEG_Eaves_UseOldPiecesTip>
+
   <EEG_Eaves_RestoreOld>Alte Position der Traufen wiederherstellen</EEG_Eaves_RestoreOld>
   <EEG_Eaves_RestoreOldTip>Traufen werden jetzt auf dem Mauerfeld selbst platziert. In einer Kolonie, die vor diesem Update gebaut wurde, stehen sie weiterhin vor der Mauer und sehen dadurch um ein Feld verschoben aus. Mit dieser Option werden sie wieder wie frueher gezeichnet und du kannst weiterspielen, ohne etwas neu zu bauen.</EEG_Eaves_RestoreOldTip>
 

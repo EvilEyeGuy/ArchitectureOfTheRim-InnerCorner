@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <EEG_Eaves_UseOldPieces>Use the old eave pieces</EEG_Eaves_UseOldPieces>
+  <EEG_Eaves_UseOldPiecesTip>On: the build menu shows the old single pieces again, which you place and turn by hand. The new eaves and Auto eaves are hidden. Off: the new eaves are back. Eaves that are already built stay as they are. Takes effect immediately.</EEG_Eaves_UseOldPiecesTip>
+
   <EEG_Eaves_RestoreOld>Restore the old eave position</EEG_Eaves_RestoreOld>
   <EEG_Eaves_RestoreOldTip>Eaves are now placed on the wall tile itself. In a colony built before this update the eaves still stand in front of the wall, so they will look shifted by one tile. Turn this on to draw them the old way again and keep playing without rebuilding anything.</EEG_Eaves_RestoreOldTip>
 
