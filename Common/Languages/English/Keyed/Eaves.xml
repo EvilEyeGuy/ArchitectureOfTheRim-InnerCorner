@@ -21,15 +21,15 @@
   <EEG_Eaves_ShowNews>Show the news</EEG_Eaves_ShowNews>
   <EEG_News_Title>Architecture of the Rim: New eaves</EEG_News_Title>
   <EEG_News_Eaves_Title>New eaves</EEG_News_Eaves_Title>
-  <EEG_News_Eaves>Eaves are now dragged over a wall. Straight parts, corners and diagonals are chosen automatically. There are 6 styles: simple, tiles, wood, thatch, shingles and slate.\n\nAuto eaves places them around a whole building: choose a style and a material, then click a wall.</EEG_News_Eaves>
+  <EEG_News_Eaves>There are 6 styles: simple, tiles, wood, thatch, shingles and slate. Each style has a button for straight pieces, corners, diagonals and diagonal corners. Q and E switch through the directions and shapes.\n\nAuto eaves places them around a whole building: choose a style and a material, then click a wall.</EEG_News_Eaves>
   <EEG_News_Diagonals_Title>Diagonal eaves</EEG_News_Diagonals_Title>
-  <EEG_News_Diagonals>Eaves turn diagonal where the wall has a step. You can turn this off in the settings, or for one building with the Square corners button.</EEG_News_Diagonals>
+  <EEG_News_Diagonals>Every style has its own buttons for diagonal pieces.\n\nIf you turn on "Automatic diagonals" in the settings, automatic eaves turn diagonal where the wall has a step. The Square corners button turns this off for one building.</EEG_News_Diagonals>
   <EEG_News_Porches_Title>Porches</EEG_News_Porches_Title>
-  <EEG_News_Porches>Outside, eaves can also be dragged over free ground, for example for porches, verandas and pavilions.</EEG_News_Porches>
+  <EEG_News_Porches>Outside, eaves can also be placed over free ground, for example for porches, verandas and pavilions.</EEG_News_Porches>
   <EEG_News_Roofs_Title>Roof view (experimental)</EEG_News_Roofs_Title>
   <EEG_News_Roofs>Draws roofs over houses with eaves on all sides. Off by default, you can turn it on in the settings.</EEG_News_Roofs>
-  <EEG_News_Old_Title>Eaves by hand</EEG_News_Old_Title>
-  <EEG_News_Old>If you prefer to choose every piece yourself, turn on "Place eaves by hand" in the settings. The build menu then has a button for straight pieces, corners, diagonals and diagonal corners of each style.\n\nEaves you have already built stay as they are.</EEG_News_Old>
+  <EEG_News_Old_Title>Automatic pieces</EEG_News_Old_Title>
+  <EEG_News_Old>If you turn off "Place eaves by hand" in the settings, you drag eaves over a wall and the straight pieces, corners and diagonals are chosen automatically.\n\nEaves you have already built stay as they are.</EEG_News_Old>
   <EEG_News_Close>Close</EEG_News_Close>
 
   <EEG_AutoEaves_Label>Auto eaves</EEG_AutoEaves_Label>

@@ -21,15 +21,15 @@
   <EEG_Eaves_ShowNews>Neuigkeiten anzeigen</EEG_Eaves_ShowNews>
   <EEG_News_Title>Architecture of the Rim: Neue Traufen</EEG_News_Title>
   <EEG_News_Eaves_Title>Neue Traufen</EEG_News_Eaves_Title>
-  <EEG_News_Eaves>Traufen ziehst du jetzt einfach über eine Mauer. Gerade Stücke, Ecken und Schrägen ergeben sich von selbst. Es gibt 6 Arten: einfach, Ziegel, Holz, Stroh, Schindeln und Schiefer.\n\n„Traufen automatisch“ setzt sie um ein ganzes Gebäude: Art und Material wählen, dann auf eine Mauer klicken.</EEG_News_Eaves>
+  <EEG_News_Eaves>Es gibt 6 Arten: einfach, Ziegel, Holz, Stroh, Schindeln und Schiefer. Jede Art hat einen Knopf für Geraden, Ecken, Schrägen und schräge Ecken. Q und E schalten durch die Richtungen und Formen.\n\n„Traufen automatisch“ setzt sie um ein ganzes Gebäude: Art und Material wählen, dann auf eine Mauer klicken.</EEG_News_Eaves>
   <EEG_News_Diagonals_Title>Schräge Traufen</EEG_News_Diagonals_Title>
-  <EEG_News_Diagonals>Wo die Mauer eine Stufe macht, werden die Traufen schräg. Das kannst du in den Einstellungen ausschalten, oder für ein einzelnes Gebäude mit dem Knopf „Eckige Ecken“.</EEG_News_Diagonals>
+  <EEG_News_Diagonals>Jede Art hat eigene Knöpfe für schräge Stücke.\n\nWenn du in den Einstellungen „Automatische Schrägen“ einschaltest, werden automatische Traufen schräg, wo die Mauer eine Stufe macht. Der Knopf „Eckige Ecken“ schaltet das für ein einzelnes Gebäude aus.</EEG_News_Diagonals>
   <EEG_News_Porches_Title>Vordächer</EEG_News_Porches_Title>
-  <EEG_News_Porches>Draußen kannst du Traufen auch über freie Felder ziehen, zum Beispiel für Vordächer, Veranden und Pavillons.</EEG_News_Porches>
+  <EEG_News_Porches>Draußen kannst du Traufen auch über freie Felder setzen, zum Beispiel für Vordächer, Veranden und Pavillons.</EEG_News_Porches>
   <EEG_News_Roofs_Title>Dachansicht (experimentell)</EEG_News_Roofs_Title>
   <EEG_News_Roofs>Zeichnet Dächer über Häuser, die rundherum Traufen haben. Ab Werk aus, einschalten kannst du sie in den Einstellungen.</EEG_News_Roofs>
-  <EEG_News_Old_Title>Traufen von Hand</EEG_News_Old_Title>
-  <EEG_News_Old>Wenn du jedes Stück selbst bestimmen willst, schalte in den Einstellungen „Traufen von Hand setzen“ ein. Dann hat das Baumenü für jede Art einen Knopf für Geraden, Ecken, Schrägen und schräge Ecken.\n\nSchon gebaute Traufen bleiben, wie sie sind.</EEG_News_Old>
+  <EEG_News_Old_Title>Stücke automatisch wählen</EEG_News_Old_Title>
+  <EEG_News_Old>Wenn du in den Einstellungen „Traufen von Hand setzen“ ausschaltest, ziehst du Traufen über eine Mauer, und gerade Stücke, Ecken und Schrägen ergeben sich von selbst.\n\nSchon gebaute Traufen bleiben, wie sie sind.</EEG_News_Old>
   <EEG_News_Close>Schließen</EEG_News_Close>
 
   <EEG_AutoEaves_Label>Traufen automatisch</EEG_AutoEaves_Label>
